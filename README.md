@@ -42,7 +42,7 @@ Pick one and it starts as a baby. It grows up with your days at the PC, walks ar
 
 <img src="docs/island-player.jpg" width="830" alt="The Island at the top of the screen, showing the song that plays">
 
-Move the mouse to the top of the screen and the Island comes out, over any app. It has your music, timers, to-dos, volume, the weather and a calculator that understands "20% of 80". Choose what's on it in **Settings > Island**.
+Move the mouse to the top of the screen and the Island comes out. It stays away while a game or a film fills the screen, unless you switch that on. It has your music, timers, to-dos, volume, the weather and a calculator that understands "20% of 80". Choose what's on it in **Settings > Island**.
 
 ## Updates
 
