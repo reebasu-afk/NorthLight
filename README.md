@@ -56,12 +56,12 @@ Northlight is made for Windows 10 and 11. So far it has mostly been tested on Wi
 
 It can also find Hue, Govee, LIFX, Nanoleaf and other lamps on your home network. Your PC can be on Wi-Fi or on a cable, as long as it's the same network. That part is new and hasn't been tried with many real lamps yet.
 
-**Govee or Yeelight not found?** Switch on **LAN Control** for the light in its own app, then press **Look again**. Not every model has that switch.
+**Govee or Yeelight not found?** Switch on **LAN Control** for the light in its own app, then press **Look again**. Not every model has that switch. A Govee light without it can be connected with a key: in the Govee Home app open **Settings > Apply for API Key**, and paste the key Govee emails you into Northlight under **Use a key**.
 
 ## Privacy
 
 - There is no account. What you write, play and do stays on your PC.
-- It goes online for the weather (Open-Meteo), exchange rates (European Central Bank), new versions (GitHub), and the larger writing model if you choose to download it (Hugging Face). These sites can see your IP address, as with any website visit.
+- It goes online for the weather (Open-Meteo), exchange rates (European Central Bank), new versions (GitHub), and the larger writing model if you choose to download it (Hugging Face). If you connect Govee lights with a key, switching them goes through Govee. These sites can see your IP address, as with any website visit.
 - Activity can be paused or turned off, and you can clear the music history.
 
 ## If it doesn't work
