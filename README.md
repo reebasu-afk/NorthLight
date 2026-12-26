@@ -54,7 +54,9 @@ When it opens, and once a day after that, Northlight checks for a newer version.
 
 Northlight is made for Windows 10 and 11. So far it has mostly been tested on Windows 11.
 
-It can also find Hue, Govee, LIFX, Nanoleaf and other lamps in your Wi-Fi. That part is new and hasn't been tried with many real lamps yet.
+It can also find Hue, Govee, LIFX, Nanoleaf and other lamps on your home network. Your PC can be on Wi-Fi or on a cable, as long as it's the same network. That part is new and hasn't been tried with many real lamps yet.
+
+**Govee or Yeelight not found?** Switch on **LAN Control** for the light in its own app, then press **Look again**. Not every model has that switch.
 
 ## Privacy
 
